@@ -12,6 +12,7 @@ controller knows where it is, and what happens when a sensor fails.
 | Project | What it shows | Demo |
 | --- | --- | --- |
 | [tfg-akf](https://github.com/Andreiviz/tfg-ekf) | Comparison between a custom dynamic model and Ardupilot's Kalman Filter | [video](link) |
+| [fpga-signal-generator](https://github.com/Andreiviz/fpga-signal-generator) | Function generator on a FPGA, controlled over a serial port: UART receiver, waveform synthesis and frequency meter, with self-checking simulations | N/A |
 <!-- | [nucleo-ahrs](https://github.com/[Andreiviz]/nucleo-ahrs) | Attitude EKF in C on an STM32, register-level SPI driver | [video](link) | -->
 
 ## Tools I use
