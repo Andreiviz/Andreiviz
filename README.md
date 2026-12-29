@@ -1,4 +1,4 @@
-# Hi, I'm [Name]
+# Hi, I'm Andrei,
 
 Computer Engineering student at the University of Alcalá (Spain).
 I work on state estimation and embedded systems for drones: how a flight
@@ -11,15 +11,16 @@ controller knows where it is, and what happens when a sensor fails.
 
 | Project | What it shows | Demo |
 | --- | --- | --- |
-| [nucleo-ahrs](https://github.com/[Andreiviz]/nucleo-ahrs) | Attitude EKF in C on an STM32, register-level SPI driver | [video](link) |
+| [tfg-akf](https://github.com/Andreiviz/tfg-ekf) | Comparison between a custom dynamic model and Ardupilot's Kalman Filter | [video](link) |
+<!-- | [nucleo-ahrs](https://github.com/[Andreiviz]/nucleo-ahrs) | Attitude EKF in C on an STM32, register-level SPI driver | [video](link) | -->
 
 ## Tools I use
 
-C, Python, MATLAB, VHDL, Git, Linux, ArduPilot (SITL), MAVLink
+C, C++, Java, Python, MATLAB, VHDL, Git, Linux, ArduPilot (SITL), MAVLink
 
 ## Contact
 
-[LinkedIn](l) · [email]
+[LinkedIn](https://www.linkedin.com/in/andrei-vizireanu-695707459/) · [avizireanusp@gmail.com]
 
 <!--
 **Andreiviz/Andreiviz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
